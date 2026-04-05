@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: jolly-benz-189a23d717-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: jolly-benz-189a23d717
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
